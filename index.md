@@ -385,9 +385,9 @@ If numbers only are required, such as in a form, use YYYY-MM-DD.
 
 Use a specific date, including the year, where appropriate, so the information still makes sense over time.
 
-Avoid relative dates and times, such as tomorrow, last week, or next Thursday, unless the content will be updated promptly.
+Avoid relative dates and times, such as tomorrow, last week, or next Monday, unless the content will be updated promptly.
 
-{% include example.html content="The deadline to complete the course is Friday, 27 November 2026." %}
+{% include example.html content="The course starts on Monday, 10 May 2027." %}
 
 **Exceptions:** Blog posts and other dated content can use relative dates because readers expect them to reflect when they were published.
 
@@ -772,7 +772,7 @@ Use the 24-hour clock.
 
 **One-time events:** Give the time in UTC (Coordinated Universal Time).
 
-{% include example.html content="10:00 UTC" %}
+{% include example.html content="10:00 UTC on 23 January 2027" %}
 
 **Recurring events:** Give the time in UTC *unless* the event needs to remain at a fixed local time where daylight saving time applies. In that case, use the local time and explicitly identify the time zone. The equivalent UTC time changes when daylight saving time starts or ends.
 
@@ -783,6 +783,26 @@ Use the 24-hour clock.
 For an audience in a particular location, use the local time zone.
 
 {% include example.html content="15:00 CEST" %}
+
+#### Deadlines
+
+If submissions close at a specific time, state the time, time zone, and date together. For a global audience, give the time in UTC.
+
+{% capture body %}
+
+Submissions close at 17:00 UTC on 22 January 2027. 
+{% endcapture %}
+{% include example.html label="Example" content=body %}
+
+#### Midnight
+
+Avoid “midnight” as some people may be unsure whether it refers to the start or end of a date.
+
+{% capture body %}
+- Use: 23:59
+- Avoid: midnight and 00:00
+{% endcapture %}
+{% include example.html label="Example" content=body %}
 
 #### Time ranges
 
