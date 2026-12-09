@@ -401,16 +401,16 @@ See also the guidance on [how to write good headings](#using-structural-elements
 
 #### Capitalization in headings
 
-Use sentence case for headings `<h1>` to `<h6>`.
+Use **sentence case** for headings `<h1>` to `<h6>`.
 
 **Exceptions:**
 
 - Capitalize any terms in the heading that are proper names.
-- Use title case for the title of a complete, fixed, authoritative work. For details, see [Title case versus sentence case — Naming new documents](#naming-new-documents)
+- Use **title case** for the titles of W3C technical publications, policies, legal documents, and courses. For details, see [Title case versus sentence case — Naming new documents](#naming-new-documents)
 
 #### Punctuation in headings
 
-Use no punctuation at the end of headings, unless a question mark is required.
+Use no punctuation at the end of headings, unless a question or exclamation mark is required.
 
 ### Labels
 
@@ -826,38 +826,37 @@ If the title uses sentence case and is not linked, enclose it in double quotatio
 
 ##### Title case
 
-Use **title case** for the title of a complete, fixed, authoritative work, such as a specification, standard, or policy.
-
-These documents typically have the following characteristics:
-
-- complete works
-- formally published and version-controlled
-- authoritative, citable documents
+Use **title case** for the titles of W3C technical publications, policies, legal documents, and courses.
 
 {% capture body %}
-- Web Content Accessibility Guidelines (WCAG)
-- W3C Process Document
-- War and Peace
-- The Chicago Manual of Style
+- **Technical report:** W3C and the State of the Web in the AI Era
+- **Specification:** CSS Color Module Level 5
+- **Standard:** Web Content Accessibility Guidelines (WCAG) 2.2
+- **Policy:** W3C Code of Conduct
+- **License:** W3C Document License
+- **Course:** Digital Accessibility Foundations Course
 {% endcapture %}
 {% include example.html label="Examples" content=body %}
 
-**Note:** When using title case, keep titles as short as practical to improve readability.
+In title case, capitalize major words. Use lower case for minor words, such as prepositions (in, on, to), conjunctions (and, but, or), and articles (a, an, the), unless they are the very first or last word of the title.
+
+Keep titles as short as practical to improve readability.
 
 ##### Sentence case
 
-Use **sentence case** for the title of any document that is ***not*** a complete, fixed, authoritative  work, unless the title includes a proper name.
+Use **sentence case** for titles of informational web pages and resources such as:
 
-These documents typically have the following characteristics:
+- information about W3C and news
+- guidance, best practices, tips, techniques, and failures
+- presentations and tutorials
 
-- form part of a larger work, such as a chapter, module, or technique
-- describe the information people can find in the document
+In sentence case, capitalize the first word and any proper nouns or terms that require capitalization, such as names of people, places, or brands.
 
 {% capture body %}
-- Contact us
-- Register for TPAC 2026
-- Accessibility requirements for media players
-- ARIA1: Using the `aria-describedby` property to provide a descriptive label for user interface controls (one technique within the Techniques for WCAG 2.2 collection)
+- **Informational web page**: Contact us
+- **News:** Authorized translations of WCAG 2.2 and 2.1 in French updated
+- **Guidance:** How people with disabilities use the web
+- **Technique:** ARIA14: Using `aria-label` to provide an accessible name where a visible label cannot be used
 {% endcapture %}
 {% include example.html label="Examples" content=body %}
 
