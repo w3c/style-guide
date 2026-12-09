@@ -442,6 +442,19 @@ To write link text for a link that takes the user to a page titled “Our missio
 
 On a given page, do not use the same link text for links that go to different destinations.
 
+#### Links to different language versions
+
+When links lead to different language versions of the same document, identify the target language in the visible link text.
+
+{% capture body %}
+
+- Implementation guide (English original)
+- Implementation guide (<span lang="zh-Hans">简体中文翻译</span>)
+{% endcapture %}
+{% include example.html label="Example" content=body %}
+
+If the original is authoritative and the translation is not, state that separately.
+
 #### In-line links
 
 Place links at the end of sentences, if possible. This helps readers understand the complete thought before deciding whether to follow the link.
